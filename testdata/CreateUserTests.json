@@ -1,0 +1,24 @@
+{
+  "createUserPositive": [
+    {
+      "name": "Test Person Positive 1",
+      "gender": "male",
+      "email": "testperson_positive1_",
+      "status": "active"
+    },
+    {
+      "name": "Test Person Positive 2",
+      "gender": "female",
+      "email": "testperson_positive2_",
+      "status": "active"
+    }
+  ],
+  "createUserNegative": [
+    {
+      "name": "",
+      "gender": "",
+      "email": "invalid-email",
+      "status": ""
+    }
+  ]
+}

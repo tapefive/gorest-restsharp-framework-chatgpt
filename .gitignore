@@ -1,0 +1,27 @@
+# Build and IDE files
+bin/
+obj/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Allure results and reports
+allure-results/
+allure-report/
+
+# Test output
+TestResults/
+*.trx
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Rider/JetBrains cache
+.idea/
+*.iml
+
+# Env vars
+.env
